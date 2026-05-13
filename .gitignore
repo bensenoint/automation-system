@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Backup files
+*.bak
+*.tmp
+*~
+
+# Editor
+.vscode/
+.idea/
+*.sublime-*
+
+# Secrets (NEVER commit)
+.env
+.env.local
+*.pem
+*.key
+secrets/
+config/secrets.*
+
+# Cowork session files
+.cowork/
+.cowork-session/
+
+# Generated dashboard snapshots (keep only main file in repo)
+dashboard/snapshots/
+dashboard-*-*.html
+
+# Logs
+*.log
+logs/
+
+# Node (if scripts use npm later)
+node_modules/
+npm-debug.log*
